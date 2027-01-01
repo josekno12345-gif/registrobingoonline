@@ -1,4 +1,4 @@
-# recuento-de-bingo-con-cartones
+# Bingo registro online
 
 Marcador para jugar al bingo en casa. Hecho por KNOunlimited.
 
